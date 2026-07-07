@@ -1,0 +1,23 @@
+[ {
+  "train_id" : "ebcdf",
+  "train_no" : "987456",
+  "seats" : [ [ 0, 0, 0, 0, 0, 0 ], [ 0, 0, 0, 0, 0, 0 ], [ 0, 0, 0, 1, 0, 0 ], [ 0, 0, 0, 0, 1, 0 ] ],
+  "station_times" : {
+    "Bangalore" : "13:50:00",
+    "Jaipur" : "15:00:00",
+    "Delhi" : "17:00:30"
+  },
+  "stations" : [ "Bangalore", "Jaipur", "Delhi" ],
+  "train_info" : "Train ID: ebcdf Train No: 987456"
+}, {
+  "train_id" : "ebcdf",
+  "train_no" : "987456",
+  "seats" : [ [ 0, 0, 0, 0, 0, 0 ], [ 0, 0, 0, 0, 0, 0 ], [ 0, 0, 0, 0, 0, 0 ], [ 0, 0, 0, 0, 0, 0 ] ],
+  "station_times" : {
+    "Bangalore" : "13:50:00",
+    "Jaipur" : "15:00:00",
+    "Delhi" : "17:00:30"
+  },
+  "stations" : [ "Bangalore", "Jaipur", "Delhi" ],
+  "train_info" : "Train ID: ebcdf Train No: 987456"
+} ]
